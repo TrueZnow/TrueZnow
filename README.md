@@ -1,78 +1,15 @@
-<div align="center">
+# 💫 About Me:
+Making projects to learn about backend dev<br>
 
-```text
-┌──────────────────────────────────────────────────────────┐
-│  root@TrueZnow:~# ./profile.sh --verbose                 │
-└──────────────────────────────────────────────────────────┘
-```
 
-**`[ PYTHON DEVELOPER ]`** · **`[ CLI & AUTOMATION ]`** · **`[ ARCH LINUX / WINDOWS ]`**
+# 💻 Tech Stack:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=TrueZnow&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=TrueZnow&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=TrueZnow&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-</div>
-
----
-
-### `> sys.info`
-
-```yaml
-user: TrueZnow
-role: Student & Developer
-editor: VSCodium
-focus:
-  - Python Programming & Algorithms
-  - CLI Applications & Data Persistence (JSON / SQLite)
-  - Web & Backend Foundations
-os:
-  - Arch Linux (i3wm)
-  - Windows 11
-```
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=TrueZnow&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
-
-### `> stack & environment`
-
-**Lenguajes y Bases de Datos**
-<div align="left">
-  ![Python](https://shields.io)
-  ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-  ![Bash Script](https://shields.io)
-  ![CSS](https://shields.io)
-</div>
-
-<br/>
-
-**Sistemas Operativos y Entorno**
-<div align="left">
-  ![Arch](https://shields.io)
-  ![i3](https://img.shields.io/badge/i3-%2352C0FF.svg?style=for-the-badge&logo=i3&logoColor=white)
-  ![Linux](https://shields.io)
-</div>
-
-<br/>
-
-**Editor y Plataformas**
-<div align="left">
-  ![VSCodium](https://shields.io)
-  ![GeeksForGeeks](https://img.shields.io/badge/GeeksforGeeks-%232F8D46.svg?style=for-the-badge&logo=geeksforgeeks&logoColor=white)
-</div>
-
----
-
-### `> pinned.projects`
-
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| **[Gestor-de-pedidos-simple](https://github.com)** | Programa de terminal en Python para registrar pedidos, validar entradas y calcular totales en `Pedidos.json`. | `Python` `JSON` `CLI` |
-
----
-
-### `> workflow.status`
-
-```bash
-\$ git status
-On branch main
-Active focus:
-  [✓] Logic & Data Structures in Python
-  [✓] File Handling & Data Persistence (JSON / SQLite)
-  [→] Building scalable CLI tools
-```
