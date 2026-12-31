@@ -1,5 +1,5 @@
 # 💫 About Me:
-Making projects to learn about backend dev<br>
+Building projects to learn backend development with Python.<br>
 
 
 # 💻 Tech Stack:
